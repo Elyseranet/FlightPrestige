@@ -54,7 +54,7 @@ npm install
 
 # 3. Configure the backend
 cp packages/backend/.env.example packages/backend/.env
-# → fill in API keys (see DOCUMENTATION.md)
+# → fill in API keys (see the project docs, Obsidian vault)
 
 # 4. Start everything
 npm run dev
@@ -63,7 +63,7 @@ npm run dev
 Web UI → http://localhost:3000  
 API docs → http://localhost:4000/api/v1/docs
 
-For the desktop app, the widget, and all technical details see [DOCUMENTATION.md](DOCUMENTATION.md).
+For the desktop app, the widget, and all technical details see the project docs (Obsidian vault).
 
 ## Data sources
 
